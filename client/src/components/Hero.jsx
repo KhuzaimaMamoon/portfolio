@@ -148,7 +148,8 @@ const Hero = () => {
                             View My Work
                         </button>
                         <a
-                            href="/Khuzaima_Mamoon_CV.pdf"
+                            href="/Khuzaima_Mamoon_CV.html"
+                            download="Khuzaima_Mamoon_CV.html"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="btn-outline"

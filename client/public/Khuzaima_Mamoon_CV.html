@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Khuzaima Mamoon – CV</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        :root {
+            --accent: #1a1a1a;
+            --muted: #555;
+            --line: #e0e0e0;
+            --page: #fff;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #f4f4f4;
+            color: var(--accent);
+            font-size: 13.5px;
+            line-height: 1.6;
+        }
+
+        .page {
+            background: var(--page);
+            max-width: 800px;
+            margin: 32px auto;
+            padding: 52px 56px;
+            box-shadow: 0 4px 24px rgba(0, 0, 0, 0.10);
+            border-radius: 4px;
+        }
+
+        /* ── Header ── */
+        header {
+            margin-bottom: 28px;
+        }
+
+        header h1 {
+            font-size: 30px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+
+        header h2 {
+            font-size: 15px;
+            font-weight: 500;
+            color: var(--muted);
+            margin-top: 4px;
+        }
+
+        .contact-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px 18px;
+            margin-top: 12px;
+            font-size: 12.5px;
+            color: var(--muted);
+        }
+
+        .contact-row a {
+            color: var(--muted);
+            text-decoration: none;
+        }
+
+        .contact-row a:hover {
+            text-decoration: underline;
+        }
+
+        /* ── Sections ── */
+        section {
+            margin-top: 26px;
+        }
+
+        .section-title {
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 1.8px;
+            text-transform: uppercase;
+            color: var(--muted);
+            border-bottom: 1.5px solid var(--line);
+            padding-bottom: 5px;
+            margin-bottom: 14px;
+        }
+
+        /* ── Experience / Education rows ── */
+        .entry {
+            margin-bottom: 18px;
+        }
+
+        .entry-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            gap: 4px;
+        }
+
+        .entry-title {
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        .entry-date {
+            font-size: 12px;
+            color: var(--muted);
+            white-space: nowrap;
+        }
+
+        .entry-sub {
+            font-size: 12.5px;
+            color: var(--muted);
+            margin-bottom: 6px;
+        }
+
+        .entry ul {
+            padding-left: 16px;
+        }
+
+        .entry li {
+            margin-bottom: 3px;
+        }
+
+        /* ── Skills ── */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 8px 24px;
+        }
+
+        .skill-group-label {
+            font-weight: 600;
+            font-size: 12.5px;
+            margin-bottom: 2px;
+        }
+
+        .skill-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 5px;
+        }
+
+        .tag {
+            background: #f0f0f0;
+            border-radius: 3px;
+            padding: 2px 8px;
+            font-size: 11.5px;
+            color: #333;
+        }
+
+        /* ── Projects ── */
+        .project {
+            margin-bottom: 14px;
+        }
+
+        .project-name {
+            font-weight: 600;
+            font-size: 13.5px;
+        }
+
+        .project-link {
+            font-size: 11.5px;
+            color: var(--muted);
+            margin-left: 6px;
+        }
+
+        .project-link a {
+            color: #0070f3;
+            text-decoration: none;
+        }
+
+        .project-desc {
+            font-size: 12.5px;
+            color: var(--muted);
+            margin-top: 2px;
+        }
+
+        /* ── Print ── */
+        @media print {
+            body {
+                background: none;
+            }
+
+            .page {
+                margin: 0;
+                box-shadow: none;
+                border-radius: 0;
+                padding: 36px 44px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="page">
+
+        <!-- ── HEADER ── -->
+        <header>
+            <h1>Khuzaima Mamoon</h1>
+            <h2>Full Stack Developer · MERN Stack Specialist</h2>
+            <div class="contact-row">
+                <span>📧 <a href="mailto:khuzaimamamoon766@gmail.com">khuzaimamamoon766@gmail.com</a></span>
+                <span>🔗 <a href="https://github.com/KhuzaimaMamoon"
+                        target="_blank">github.com/KhuzaimaMamoon</a></span>
+                <span>💼 <a href="https://www.linkedin.com/in/khuzaima-mamoon-759357277/"
+                        target="_blank">linkedin.com/in/khuzaima-mamoon</a></span>
+                <span>🌍 Islamabad, Pakistan</span>
+            </div>
+        </header>
+
+        <!-- ── SUMMARY ── -->
+        <section>
+            <div class="section-title">Professional Summary</div>
+            <p>
+                Passionate Full Stack Developer with 2+ years of hands-on experience building scalable
+                web applications using the MERN stack (MongoDB, Express.js, React.js, Node.js).
+                Proven ability to deliver end-to-end solutions — from responsive frontends to robust
+                REST APIs and database design. Experience working both independently (freelance) and
+                in a hybrid team environment. Currently pursuing a BS in Information Technology.
+            </p>
+        </section>
+
+        <!-- ── EXPERIENCE ── -->
+        <section>
+            <div class="section-title">Experience</div>
+
+            <div class="entry">
+                <div class="entry-header">
+                    <span class="entry-title">Frontend Developer — Hybrid Internship</span>
+                    <span class="entry-date">July 2025 – Sep 2025</span>
+                </div>
+                <div class="entry-sub">Unicress · Islamabad, Pakistan (Hybrid)</div>
+                <ul>
+                    <li>Designed and developed fully responsive UIs using React.js and Tailwind CSS.</li>
+                    <li>Collaborated with the engineering team using Git and GitHub workflows and code reviews.</li>
+                    <li>Integrated third-party REST APIs and Firebase services into production applications.</li>
+                    <li>Contributed to UI/UX improvements resulting in a cleaner, more consistent product look.</li>
+                </ul>
+            </div>
+
+            <div class="entry">
+                <div class="entry-header">
+                    <span class="entry-title">Full Stack Developer — Freelance</span>
+                    <span class="entry-date">2023 – Present</span>
+                </div>
+                <div class="entry-sub">Self-Employed / Upwork · Remote</div>
+                <ul>
+                    <li>Built full-stack MERN applications for clients across event management, real estate, and
+                        e-commerce.</li>
+                    <li>Developed scalable RESTful APIs with Express.js, MongoDB, and JWT-based authentication.</li>
+                    <li>Implemented Redux Toolkit for global state management in complex React applications.</li>
+                    <li>Deployed and managed production applications on Vercel with CI/CD via GitHub.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ── EDUCATION ── -->
+        <section>
+            <div class="section-title">Education</div>
+            <div class="entry">
+                <div class="entry-header">
+                    <span class="entry-title">BS Information Technology</span>
+                    <span class="entry-date">2022 – Present</span>
+                </div>
+                <div class="entry-sub">Quaid-e-Azam University · Islamabad, Pakistan</div>
+            </div>
+        </section>
+
+        <!-- ── SKILLS ── -->
+        <section>
+            <div class="section-title">Technical Skills</div>
+            <div class="skills-grid">
+                <div>
+                    <div class="skill-group-label">Frontend</div>
+                    <div class="skill-tags">
+                        <span class="tag">React.js</span>
+                        <span class="tag">Next.js</span>
+                        <span class="tag">Redux Toolkit</span>
+                        <span class="tag">Tailwind CSS</span>
+                        <span class="tag">HTML5</span>
+                        <span class="tag">CSS3</span>
+                        <span class="tag">JavaScript (ES6+)</span>
+                    </div>
+                </div>
+                <div>
+                    <div class="skill-group-label">Backend</div>
+                    <div class="skill-tags">
+                        <span class="tag">Node.js</span>
+                        <span class="tag">Express.js</span>
+                        <span class="tag">REST APIs</span>
+                        <span class="tag">JWT Auth</span>
+                        <span class="tag">Nodemailer</span>
+                    </div>
+                </div>
+                <div style="margin-top:10px">
+                    <div class="skill-group-label">Database</div>
+                    <div class="skill-tags">
+                        <span class="tag">MongoDB</span>
+                        <span class="tag">Mongoose</span>
+                        <span class="tag">Firebase</span>
+                    </div>
+                </div>
+                <div style="margin-top:10px">
+                    <div class="skill-group-label">Tools & DevOps</div>
+                    <div class="skill-tags">
+                        <span class="tag">Git</span>
+                        <span class="tag">GitHub</span>
+                        <span class="tag">Vercel</span>
+                        <span class="tag">Vite</span>
+                        <span class="tag">Postman</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── PROJECTS ── -->
+        <section>
+            <div class="section-title">Featured Projects</div>
+
+            <div class="project">
+                <span class="project-name">Eventora — MERN Event Management System</span>
+                <span class="project-link"><a
+                        href="https://github.com/KhuzaimaMamoon/Eventora-MERN-main">github.com/…/Eventora-MERN-main</a></span>
+                <div class="project-desc">Full-stack event management platform with CRUD operations, REST APIs
+                    (Express/Node.js), MongoDB integration, and a responsive React UI.</div>
+            </div>
+
+            <div class="project">
+                <span class="project-name">MERN Estate — Real Estate Marketplace</span>
+                <span class="project-link"><a
+                        href="https://github.com/KhuzaimaMamoon/mern-estate-main">github.com/…/mern-estate-main</a></span>
+                <div class="project-desc">Full-stack property listing app with JWT auth, image uploads, search &amp;
+                    filter, and Redux Toolkit state management.</div>
+            </div>
+
+            <div class="project">
+                <span class="project-name">Talent IQ — AI-Powered Talent Matching Platform</span>
+                <span class="project-link"><a
+                        href="https://github.com/KhuzaimaMamoon/Talent-IQ-master">github.com/…/Talent-IQ-master</a></span>
+                <div class="project-desc">Next.js + MERN hiring platform with candidate/recruiter profiles, job
+                    postings, application management, and AI-based matching.</div>
+            </div>
+
+            <div class="project">
+                <span class="project-name">Orderly Bite — Food Ordering App</span>
+                <span class="project-link"><a
+                        href="https://github.com/KhuzaimaMamoon/Orderly_bite">github.com/…/Orderly_bite</a></span>
+                <div class="project-desc">React/Vite food ordering frontend with React Router navigation and a
+                    responsive, modern UI.</div>
+            </div>
+
+            <div class="project">
+                <span class="project-name">Crypto Dashboard — Cryptocurrency Tracker</span>
+                <span class="project-link"><a
+                        href="https://github.com/KhuzaimaMamoon/Crypto_Dashboard">github.com/…/Crypto_Dashboard</a></span>
+                <div class="project-desc">React/Vite dashboard displaying live cryptocurrency data with multi-page
+                    navigation via React Router.</div>
+            </div>
+        </section>
+
+    </div>
+</body>
+
+</html>
