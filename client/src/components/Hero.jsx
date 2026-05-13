@@ -87,9 +87,9 @@ const Hero = () => {
             />
 
             {/* ── Hero Content: two-column layout ── */}
-            <div className="relative z-10 w-full max-w-6xl mx-auto px-6 flex flex-col-reverse lg:flex-row items-center gap-12 lg:gap-16">
+            <div className="relative z-10 w-full max-w-6xl mx-auto px-4 sm:px-6 pb-20 lg:pb-0 flex flex-col-reverse lg:flex-row items-center gap-8 sm:gap-12 lg:gap-16">
                 {/* ── Left: Text content ── */}
-                <div className="flex-1 text-center lg:text-left">
+                <div className="flex-1 text-center lg:text-left w-full">
                     {/* Greeting badge */}
                     <div
                         className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-white/10 text-white/50 text-sm mb-6 animate-fade-in-down"
@@ -101,7 +101,7 @@ const Hero = () => {
 
                     {/* Main heading */}
                     <h1
-                        className="text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-4 animate-fade-in-up"
+                        className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-white leading-tight mb-4 animate-fade-in-up"
                         style={{ animationDelay: "0.15s", letterSpacing: "-0.03em" }}
                     >
                         Hi, I'm{" "}
@@ -110,7 +110,7 @@ const Hero = () => {
 
                     {/* Typewriter subtitle */}
                     <div
-                        className="text-xl md:text-2xl lg:text-3xl font-semibold text-white/70 mb-6 animate-fade-in-up h-10"
+                        className="text-lg sm:text-xl md:text-2xl lg:text-3xl font-semibold text-white/70 mb-5 animate-fade-in-up h-10"
                         style={{ animationDelay: "0.3s" }}
                     >
                         <Typewriter
@@ -131,7 +131,7 @@ const Hero = () => {
 
                     {/* Bio */}
                     <p
-                        className="text-white/50 text-base md:text-lg max-w-xl mx-auto lg:mx-0 mb-8 leading-relaxed animate-fade-in-up"
+                        className="text-white/50 text-sm sm:text-base md:text-lg max-w-xl mx-auto lg:mx-0 mb-7 leading-relaxed animate-fade-in-up"
                         style={{ animationDelay: "0.45s" }}
                     >
                         A passionate Full Stack Developer specializing in the MERN stack. I
@@ -141,18 +141,18 @@ const Hero = () => {
 
                     {/* CTA Buttons */}
                     <div
-                        className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start mb-10 animate-fade-in-up"
+                        className="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center lg:justify-start mb-8 animate-fade-in-up"
                         style={{ animationDelay: "0.6s" }}
                     >
-                        <button onClick={scrollToProjects} className="btn-primary">
+                        <button onClick={scrollToProjects} className="btn-primary w-full sm:w-auto justify-center">
                             View My Work
                         </button>
                         <a
-                            href="/Khuzaima_Mamoon_CV.html"
-                            download="Khuzaima_Mamoon_CV.html"
+                            href="/Khuzaima_Mamoon_CV.pdf"
+                            download="Khuzaima_Mamoon_CV.pdf"
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="btn-outline"
+                            className="btn-outline w-full sm:w-auto justify-center"
                         >
                             <FiDownload size={16} />
                             Download CV
@@ -200,7 +200,7 @@ const Hero = () => {
                     transition={{ duration: 0.8, ease: "easeOut", delay: 0.2 }}
                 >
                     <motion.div
-                        className="relative w-64 h-64 md:w-80 md:h-80 lg:w-96 lg:h-96"
+                        className="relative w-48 h-48 sm:w-64 sm:h-64 md:w-80 md:h-80 lg:w-96 lg:h-96"
                         animate={{ y: [0, -12, 0] }}
                         transition={{ duration: 4, repeat: Infinity, ease: "easeInOut" }}
                         whileHover={{ scale: 1.04, transition: { duration: 0.3 } }}
