@@ -8,14 +8,19 @@ import React, { useState } from "react";
 import { motion } from "framer-motion";
 import axios from "axios";
 import toast from "react-hot-toast";
-import { FiGithub, FiLinkedin, FiMail, FiSend } from "react-icons/fi";
+import { FiGithub, FiLinkedin, FiMail, FiPhone, FiSend } from "react-icons/fi";
 
-/* ── Social links data ── */
+/* ── Social & Contact links data ── */
 const SOCIAL_LINKS = [
     {
-        label: "GitHub",
-        href: "https://github.com/KhuzaimaMamoon",
-        icon: <FiGithub size={20} />,
+        label: "Email",
+        href: "mailto:khuzaimamamoon766@gmail.com",
+        icon: <FiMail size={20} />,
+    },
+    {
+        label: "Phone: 0323 6874331",
+        href: "tel:03236874331",
+        icon: <FiPhone size={20} />,
     },
     {
         label: "LinkedIn",
@@ -23,9 +28,9 @@ const SOCIAL_LINKS = [
         icon: <FiLinkedin size={20} />,
     },
     {
-        label: "Email",
-        href: "mailto:khuzaimamamoon766@gmail.com",
-        icon: <FiMail size={20} />,
+        label: "GitHub",
+        href: "https://github.com/KhuzaimaMamoon",
+        icon: <FiGithub size={20} />,
     },
 ];
 

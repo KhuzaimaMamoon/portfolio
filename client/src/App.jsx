@@ -41,9 +41,10 @@ const App = () => {
 
             {/* Main sections */}
             <main>
-                {/* ── Hero (with profile image) ── */}
+                {/* ── Hero & Bio ── */}
                 <section id="about">
                     <Hero />
+                    <About />
                 </section>
 
                 {/* ── Skills ── */}

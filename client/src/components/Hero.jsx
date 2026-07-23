@@ -118,8 +118,8 @@ const Hero = () => {
                                 strings: [
                                     "Full Stack Developer",
                                     "MERN Stack Specialist",
+                                    "Creator of RozVisit",
                                     "React & Node.js Engineer",
-                                    "Problem Solver",
                                 ],
                                 autoStart: true,
                                 loop: true,
@@ -131,12 +131,10 @@ const Hero = () => {
 
                     {/* Bio */}
                     <p
-                        className="text-white/50 text-sm sm:text-base md:text-lg max-w-xl mx-auto lg:mx-0 mb-7 leading-relaxed animate-fade-in-up"
+                        className="text-white/70 text-sm sm:text-base md:text-lg max-w-xl mx-auto lg:mx-0 mb-7 leading-relaxed animate-fade-in-up font-normal"
                         style={{ animationDelay: "0.45s" }}
                     >
-                        A passionate Full Stack Developer specializing in the MERN stack. I
-                        build scalable, performant web apps with clean code and great user
-                        experiences.
+                        Full Stack Developer building production-ready web applications with the MERN stack — including RozVisit, a live SaaS platform serving real users.
                     </p>
 
                     {/* CTA Buttons */}
